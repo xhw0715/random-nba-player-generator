@@ -34,6 +34,6 @@ Currently, the generator provides fully random results. Filters such as team, po
 
 People use random NBA player generators to discover new players, make unbiased selections, settle debates, or simply have fun with basketball-related challenges.
 
-## Wenn Sie es erleben möchten, klicken Sie auf den Link.
+## If you want to experience it, you can click on the link
 
 https://randomnbaplayergenerator.net/
